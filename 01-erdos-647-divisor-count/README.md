@@ -1,6 +1,6 @@
 # Erdős Problem #647: A Divisor-Count Inequality
 
-**Status: open** (checked 2026-11-24) · **Active project** · **Prize:** £25 offered by Erdős (1992) for an example
+**Status: open** (checked 2026-11-24) · **First up, work about to begin** · **Prize:** £25 offered by Erdős (1992) for an example
 
 | | |
 |---|---|
